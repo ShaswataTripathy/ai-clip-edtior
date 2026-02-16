@@ -1,0 +1,41 @@
+# AI Clip Cutter Requirements
+#
+# IMPORTANT: Install PyTorch with CUDA support FIRST before installing these requirements!
+#
+# For Windows/Linux with NVIDIA GPU (CUDA 12.x):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# For Windows/Linux with NVIDIA GPU (CUDA 11.8):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# For CPU-only (slower, not recommended):
+#   pip install torch torchvision torchaudio
+#
+# Then install these requirements:
+#   pip install -r requirements.txt
+#
+# Or use the quick install script below
+
+# Core AI/ML libraries (PyTorch installed separately above)
+transformers>=4.40.0
+accelerate>=0.20.0
+
+# Quantization support (Windows users need bitsandbytes-windows)
+# For Windows: pip install bitsandbytes-windows
+# For Linux: uncomment the line below
+# bitsandbytes>=0.41.0
+
+# Image/Video processing
+pillow>=10.0.0
+opencv-python>=4.8.0
+scenedetect[opencv]>=0.6.0
+ffmpeg-python>=0.2.0
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Utilities
+tqdm>=4.65.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0

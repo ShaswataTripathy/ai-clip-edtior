@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Models (large files)
+models/
+*.bin
+*.safetensors
+*.pth
+*.pt
+
+# Output
+output/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code
+.claude/
+
+# Additional model formats
+*.onnx
+*.h5
+*.pb
+*.gguf
+*.pkl
+*.pickle
+*.joblib
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Additional video formats
+*.webm
+
+# Data files
+*.csv
+*.parquet
+*.sqlite
+*.db
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+
+# Binaries
+*.exe
+*.dll
